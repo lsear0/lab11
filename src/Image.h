@@ -16,6 +16,9 @@ public:
   ~Image();
 
   // methods
+  /**
+  @brief Saves ASCII output to a text file.
+  **/
   void saveAs(const std::string &filename) const;
   int getWidth() const;
   int getHeight() const;
