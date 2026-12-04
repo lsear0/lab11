@@ -6,8 +6,8 @@ jobs:
         runs-on: ubuntu-latest
         steps:
             - name: Check out repository code
-                uses: actions/checkout@v5
+              uses: actions/checkout@v5
             - name: Hello World
-                run: |
-                echo hello world!
+              run: |
+              echo hello world!
             - run: echo "This job's status is ${{ job.status }}."
